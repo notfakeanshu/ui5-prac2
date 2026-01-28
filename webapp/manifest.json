@@ -1,0 +1,34 @@
+{
+    "_version": "1.65.0",
+    "sap.app": {
+        "id": "ui5.prac2",
+        "title": "UI5",
+        "description": "practicing the UI5",
+        "type": "application",
+        "applicationVersion": {
+            "version" : "1.0.0"
+        }
+    },
+    "sap.ui": {
+	"technology": "UI5",
+	"deviceTypes": {
+		"desktop": true,
+		"tablet": true,
+		"phone": true
+	}
+  },
+  "sap.ui5": {
+	"dependencies": {
+	  "minUI5Version": "1.108.0",
+	  "libs": {
+		"sap.ui.core": {},
+		"sap.m": {}
+	  }
+	},
+	"rootView": {
+		"viewName": "ui5.prac2.view.App",
+		"type": "XML",
+		"id": "app"
+	}
+  }
+}

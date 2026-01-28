@@ -1,0 +1,15 @@
+<mvc:View
+  controllerName = "ui5.prac2.controller.App"
+  xmlns="sap.m"
+  xmlns:mvc="sap.ui.core.mvc">
+  <VBox class="sapUiMediumMargin">
+      <Title text="Hi There Fellas!" level="H2" />
+      <Text text="Glad to see you Here" />
+      <Button text = "Click me" press = ".onInvokeFunc"/>
+      <Input
+      value = "{/recipient/name}"
+      description = "{/recipient/name}"
+      valueLiveUpdate = "true"
+      width = "30%"/>
+    </VBox>
+</mvc:View>
