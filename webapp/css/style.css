@@ -1,0 +1,8 @@
+.myAppDemoWT .wlcmTxt{
+    font-weight : bold;
+}
+.myAppDemoWT .pageBox{
+     background-color: var(--sapButton_Emphasized_Background); 
+    color: var(--sapButton_Emphasized_TextColor);
+    display: inline-block;
+}
