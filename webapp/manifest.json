@@ -20,26 +20,62 @@
     }
   },
 
-  "sap.ui5": {
-    "resources":{
-      "css":[
-        {
-          "uri": "css/style.css"
-        }
-      ]
-    },
-    "dependencies": {
-      "minUI5Version": "1.108.0",
-      "libs": {
-        "sap.ui.core": {},
-        "sap.m": {}
-      }
-    },
+"sap.ui5": {
 
-    "rootView": {
-      "viewName": "ui5.prac2.view.App",
-      "type": "XML",
-      "id": "app"
+"routing" : {
+  "config" : {
+    "routerClass" : "sap.m.routing.Router",
+    "type" : "View",
+    "viewType" : "XML",
+    "path" : "ui5.prac2.view",
+    "controlId" : "app",
+    "controlAggregation" : "pages"
+  },
+  "routes" : [
+    {
+      "pattern" : "",
+      "name" : "home",
+      "target" : "home"
+    },
+    {
+      "pattern" : "shoppingList",
+      "name" : "shoppingList",
+      "target" : "shoppingList"
+    }
+  ],
+  "targets" : {
+    "home" : {
+      "id" : "home",
+      "name" : "home"
+    }, 
+    "shoppingList" : {
+      "id" : "shoppingList",
+      "name" : "secPage"
     }
   }
+},
+  "resources": {
+    "css": [
+      { "uri": "css/style.css" }
+    ]
+  },
+  "dependencies": {
+    "minUI5Version": "1.108.0",
+    "libs": {
+      "sap.ui.core": {},
+      "sap.m": {}
+    }
+  },
+  "models": {
+    "shoppingList" : {
+      "type" : "sap.ui.model.json.JSONModel",
+      "uri" : "model/shoppingList.json"
+    }
+  },
+  "rootView": {
+    "viewName": "ui5.prac2.view.App",
+    "type": "XML",
+    "id": "app"
+  }
+}
 }

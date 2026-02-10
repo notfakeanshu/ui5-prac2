@@ -1,0 +1,27 @@
+[
+        {
+            "Name": "Biscuit",
+            "Quantity": "5",
+            "Status": "A"
+        },
+        {
+            "Name": "Pen",
+            "Quantity": "2",
+            "Status": "B"
+        },
+        {
+            "Name": "Pasta",
+            "Quantity": "1",
+            "Status": "C"
+        },
+        {
+            "Name": "Wheat",
+            "Quantity": "1",
+            "Status": "A"
+        },
+        {
+            "Name": "Keychain",
+            "Quantity": "2",
+            "Status": "B"
+        }
+]

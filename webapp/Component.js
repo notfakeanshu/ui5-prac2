@@ -10,7 +10,7 @@ sap.ui.define([
          manifest: "json"
       },
 
-      init() {
+      init : function () {
          UIComponent.prototype.init.apply(this, arguments);
 
          const oData = {
@@ -20,6 +20,8 @@ sap.ui.define([
          };
          const oModel = new JSONModel(oData);
          this.setModel(oModel);
+         this.getRouter().initialize();
       }
    });
 });
+

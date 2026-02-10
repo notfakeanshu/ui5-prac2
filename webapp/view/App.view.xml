@@ -5,25 +5,9 @@
   displayBlock = "true">
   <Shell>
   <App id = "app" class = "myAppDemoWT"> 
-  <pages>
-  <Page id = "pg1" title = "Page 1"> 
-  <content> 
-  <VBox>
-  <Text text = "Hi this is Page 1!" class = "wlcmTxt"/>
-  <Button text = "Page 2" press = ".goToPageTwo" class  = "pageBox"/>
-  </VBox>
-  </content>
-  </Page>
-  <Page id = "pg2" title = "Page 2"> 
-  <content> 
-  <!-- XML NESTED VIEW-->
-  <mvc:XMLView viewName = "ui5.prac2.view.secPage"/>
-  </content>
-  </Page>
-  </pages>
   </App>
   </Shell>
-</mvc:View>
+</mvc:View> 
 
 <!-- <mvc:View
   controllerName = "ui5.prac2.controller.App"
@@ -40,4 +24,5 @@
       width = "30%"/>
     </VBox>
 </mvc:View> -->
+
 

@@ -1,0 +1,49 @@
+<mvc:View 
+controllerName = "ui5.prac2.controller.shoppingList"
+xmlns="sap.m" 
+xmlns:core = "sap.ui.core"
+xmlns:mvc="sap.ui.core.mvc">
+<VBox>
+<SearchField
+  width = "95%"
+  liveChange = ".onItemSearch"
+  placeholder = "Search by name..."/>
+  <List
+    id = "sList"
+    headerText="Things to Buy"
+    class="sapUiResponsiveMargin"
+    width="auto"
+    items="{shoppingList>/shoppingList}">
+
+     <items>
+      <ObjectListItem
+  title="{shoppingList>Quantity} x {shoppingList>Name}"
+  number="{
+    parts: [
+      { path: 'shoppingList>Quantity' },
+      { path: 'shoppingList>Price' },
+      { path: 'view>/currency' } 
+    ],
+    formatter: '.calculateTotal'
+  }"
+  numberUnit="{view>/currency}">
+    <firstStatus>
+      <ObjectStatus
+      core:require = "{
+        Formatter : 'ui5/prac2/model/formatter'
+      }"
+      text = "{
+        path: 'shoppingList>Status',
+        formatter: 'Formatter.formatStatus'
+      }"
+      state = "{
+        path: 'shoppingList>Status',
+        formatter: 'Formatter.formatColor'
+      }"/>
+    </firstStatus>
+    </ObjectListItem>
+     </items>
+
+  </List>
+  </VBox>
+</mvc:View>

@@ -1,0 +1,14 @@
+<mvc:View
+    controllerName = "ui5.prac2.controller.App"
+    xmlns = "sap.m"
+    xmlns:mvc = "sap.ui.core.mvc"
+    displayBlock = "true">
+  <Page id = "home" title = "Page 1"> 
+  <content> 
+  <VBox class = "sapUiMediumMargin">
+  <Text text = "Hi this is Page 1!" class = "wlcmTxt"/>
+  <Button text = "Page 2" press = ".goToPageTwo" class  = "pageBox" icon = "sap-icon://delete" tooltip = "Delete"/>
+  </VBox>
+  </content>
+  </Page>
+</mvc:View>

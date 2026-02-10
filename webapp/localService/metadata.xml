@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="1.0"
+  xmlns:edmx="http://schemas.microsoft.com/ado/2007/06/edmx">
+
+  <edmx:DataServices
+    m:DataServiceVersion="2.0"
+    xmlns:m="http://schemas.microsoft.com/ado/2007/08/dataservices/metadata">
+
+    <!-- 1) Define your entity (one row/item) -->
+    <Schema Namespace="ShoppingModel"
+      xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+
+      <EntityType Name="ShoppingItem">
+        <Key>
+          <PropertyRef Name="Name"/>
+        </Key>
+
+        <Property Name="Name"
+          Type="Edm.String"
+          Nullable="false"
+          MaxLength="100"
+          Unicode="true"/>
+
+        <Property Name="Quantity"
+          Type="Edm.Int32"
+          Nullable="false"/>
+
+        <Property Name="Status"
+          Type="Edm.String"
+          Nullable="false"
+          MaxLength="1"
+          FixedLength="true"
+          Unicode="true"/>
+      </EntityType>
+
+    </Schema>
+
+    <!-- 2) Define the service container and the collection (EntitySet) -->
+    <Schema Namespace="ShoppingService"
+      xmlns="http://schemas.microsoft.com/ado/2008/09/edm">
+
+      <EntityContainer Name="ShoppingEntities"
+        m:IsDefaultEntityContainer="true">
+
+        <EntitySet Name="shoppingList"
+          EntityType="ShoppingModel.ShoppingItem"/>
+      </EntityContainer>
+
+    </Schema>
+
+  </edmx:DataServices>
+</edmx:Edmx>
